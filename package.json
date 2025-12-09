@@ -1,5 +1,5 @@
 {
-  "name": "defect-tracker",
+  "name": "defect-tail",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -19,7 +19,10 @@
     "postcss": "8.5.6",
     "react": "19.2.1",
     "react-dom": "19.2.1",
-    "tailwindcss": "4.1.17",
+    "tailwindcss": "3.3.3",
     "typescript": "5.9.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.10"
   }
 }
